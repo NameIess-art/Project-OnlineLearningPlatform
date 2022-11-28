@@ -27,6 +27,7 @@ spring:
 tj:
   swagger:
     enable: true
+    enableResponseWrap: true
     package-path: com.tianji.message.controller
     title: 鏅烘眹浜戣鍫?- 娑堟伅涓績鎺ュ彛鏂囨。
     description: 璇ユ湇鍔＄敤浜庣珯鍐呬俊銆侀€氱煡绠＄悊銆佺煭淇″彂閫佺瓑鍔熻兘
