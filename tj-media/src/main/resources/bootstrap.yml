@@ -26,7 +26,7 @@ tj:
   swagger:
     enable: true
     package-path: com.tianji.media.controller
-    title: 鏅烘眹浜戣鍫?- 濯掕祫涓績鎺ュ彛鏂囨。
+    title: 澶╂満瀛﹀爞 - 濯掕祫涓績鎺ュ彛鏂囨。
     description: 璇ユ湇鍔″寘鍚浘鐗囩鐞嗐€佸獟璧勭鐞嗙瓑
     contact-name: 浼犳櫤鏁欒偛路鐮旂┒闄?
     contact-url: http://www.itcast.cn/
